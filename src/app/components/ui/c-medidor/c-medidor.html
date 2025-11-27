@@ -1,0 +1,14 @@
+<div class="c-medidor">
+    <h3 class="c-medidor__title">{{ tittle }}</h3>
+    <p class="c-medidor__content">{{ content }}</p>
+
+    <div class="c-medidor__comparison">
+        <p>*{{ versus1 }}</p>
+        <p>*{{ versus2 }}</p>
+        <span class="c-medidor__percentage">{{ percentage1 }}%</span>
+        <span class="c-medidor__percentage">{{ percentage2 }}%</span>
+    </div>
+    <div class="c-medidor__bar">
+        <progress class="c-medidor__bar c-medidor__bar--fill" max="100" [value]="percentage1"></progress>
+    </div>
+</div>

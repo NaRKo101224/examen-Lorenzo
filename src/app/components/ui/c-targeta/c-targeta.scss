@@ -1,0 +1,25 @@
+.c-targeta{
+    --c-targeta-width: var(--mlt-sys-width-2);
+    --c-targeta-font-color: var(--mlt-sys-color-letters);
+    --c-targeta-padding: var(--mlt-sys-padding-1);
+    --c-targeta-margin: var(--mlt-sys-margin-3);
+    --c-targeta-margins-title-content: var(--mlt-sys-margin-2);
+
+    display: flex;
+    flex-direction: column;
+    width: var(--c-targeta-width);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+    padding: var(--c-targeta-padding);
+    margin: var(--c-targeta-margin);
+
+
+    &__title{
+        margin: var(--c-targeta-margins-title-content);
+    }
+
+    &__content{
+        color: var(--c-targeta-font-color);
+        margin: var(--c-targeta-margins-title-content);
+
+    }
+}

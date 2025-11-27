@@ -1,0 +1,28 @@
+@use "sass:list";
+@use "../01_utilities/index" as utilities;
+
+:root {
+    @for $i from 1 through list.length(utilities.$margins) {
+        $margin: list.nth(utilities.$margins, $i);
+        --mlt-sys-margin-#{$i}: #{$margin};
+    }
+}
+
+@for $i from 1 through list.length(utilities.$margins) {
+    .g--margin-#{$i} {
+        width: var(--mlt-sys-margin-#{$i}) !important;
+    }
+}
+
+:root {
+    @for $i from 1 through list.length(utilities.$margins-bottoms) {
+        $margin-bottom: list.nth(utilities.$margins-bottoms, $i);
+        --mlt-sys-margin-bottom-#{$i}: #{$margin-bottom};
+    }
+}
+
+@for $i from 1 through list.length(utilities.$margins-bottoms) {
+    .g--margin-bottom-#{$i} {
+        width: var(--mlt-sys-margin-bottom-#{$i}) !important;
+    }
+}

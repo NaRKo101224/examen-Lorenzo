@@ -1,0 +1,51 @@
+<div class="l-listas">
+<c-targeta [title]="'Traffic'" [content]="'Insight into HTTP requests distribution'">
+    <c-medidor [tittle]="'Mobile & Desktop'" 
+    [content]="'Mobile device vs. desktop HTTP requests distribution'"
+    [versus1]="'Mobile'"
+    [versus2]="'Desktop'"
+    [percentage1]="42.4"
+    [percentage2]="57.5"></c-medidor>
+    <c-medidor [tittle]="'Bot vs. Human'" 
+    [content]="'Bot (automated) vs. human HTTP requests distributionLearn more'"
+    [versus1]="'Bot'"
+    [versus2]="'Human'"
+    [percentage1]="27.9"
+    [percentage2]="72.1"></c-medidor>
+    <c-medidor [tittle]="'Layer 3 & 4 Attacks'" 
+    [content]="'DDoS Attack Type'"
+    [versus1]="'TCP'"
+    [versus2]="'UDP'"
+    [percentage1]="45.1"
+    [percentage2]="54.9"></c-medidor>
+</c-targeta>
+<c-targeta [title]="'Adoption & Usage'" [content]="'Insight into adoption and usage of key protocols'">
+    <c-medidor [tittle]="'Internet Protocol versions'"
+    [content]="'IPv4 vs. IPv6'"
+    [versus1]="'IPv4'"
+    [versus2]="'IPv6'"
+    [percentage1]="60.4"
+    [percentage2]="39.6"></c-medidor>
+    <c-medidor [tittle]="'HTTP versions'"
+    [content]="'HTTP/1.x vs. HTTP/2'"
+    [versus1]="'HTTP/1.x'"
+    [versus2]="'HTTP/2'"
+    [percentage1]="9.2"
+    [percentage2]="90.8"></c-medidor>
+</c-targeta>
+<c-targeta [title]="'Internet Services popularity'" [content]="'Top 10 services based on 1.1.1.1 DNS resolver traffic'">
+    <div class="l-listas">
+        <div circulo>1</div><p>Google</p>
+        <div circulo>2</div><p>Google</p>
+        <div circulo>3</div><p>Google</p>
+        <div circulo>4</div><p>Google</p>
+        <div circulo>5</div><p>Google</p>
+        <div circulo>6</div><p>Google</p>
+        <div circulo>7</div><p>Google</p>
+        <div circulo>8</div><p>Google</p>
+        <div circulo>9</div><p>Google</p>
+
+    </div>
+</c-targeta>
+</div>
+<router-outlet />
